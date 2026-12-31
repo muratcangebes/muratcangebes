@@ -34,7 +34,3 @@ App Store: [Solva](https://apps.apple.com/tr/app/id6785253360) · [Faykit](https
 ### In English
 
 Full stack and mobile developer based in Istanbul. I talk to clients directly, work out what they need and build it. I designed, built and shipped two iOS apps on my own, Solva and Faykit. Open to freelance work.
-
-<br>
-
-<a href="https://muratcan.work"><picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/sahil-dark.webp"><img src="gorsel/sahil-light.webp" alt="Tasarımdan yayına, bir ürünün bütün katmanları. muratcan.work" width="100%"></picture></a>
