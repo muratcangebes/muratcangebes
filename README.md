@@ -1,5 +1,5 @@
 <!-- Görseller muratcan.work sitesinden alındı. -->
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="gorsel/giris-dar-dark.webp"><source media="(max-width: 600px)" srcset="gorsel/giris-dar-light.webp"><source media="(prefers-color-scheme: dark)" srcset="gorsel/giris-dark.webp"><img src="gorsel/giris-light.webp" alt="Full stack ve mobil geliştiriciyim. İstanbul'dayım. Müşteriyle ve yetkililerle kendim konuşur, sorunu çalışan bir ürüne çeviririm. Nasıl çalışıyorum: dinlerim, öneririm, geliştiririm, sürdürürüm. Freelance işlere açığım." width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="gorsel/giris-dar-dark.webp"><source media="(max-width: 600px)" srcset="gorsel/giris-dar-light.webp"><source media="(prefers-color-scheme: dark)" srcset="gorsel/giris-dark.webp"><img src="gorsel/giris-light.webp" alt="Full stack ve mobil geliştiriciyim. İstanbul'dayım. Müşteriyle ve yetkililerle kendim konuşur, sorunu çalışan bir ürüne çeviririm. Nasıl çalışıyorum: dinlerim, öneririm, geliştiririm, sürdürürüm. Tam zamanlı iş fırsatlarına açığım." width="100%"></picture>
 
 <a href="https://muratcan.work/muratcan-gebes-cv.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/dugme-cv-dark.webp"><img src="gorsel/dugme-cv-light.webp" alt="CV (PDF)" width="116"></picture></a> <a href="https://muratcan.work"><picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/dugme-site-dark.webp"><img src="gorsel/dugme-site-light.webp" alt="muratcan.work" width="133"></picture></a> <a href="https://www.linkedin.com/in/muratcangebes"><picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/dugme-linkedin-dark.webp"><img src="gorsel/dugme-linkedin-light.webp" alt="LinkedIn" width="111"></picture></a>
 
@@ -33,4 +33,4 @@ App Store: [Solva](https://apps.apple.com/tr/app/id6785253360) · [Faykit](https
 
 ### In English
 
-Full stack and mobile developer based in Istanbul. I talk to clients directly, work out what they need and build it. I designed, built and shipped two iOS apps on my own, Solva and Faykit. Open to freelance work.
+Full stack and mobile developer based in Istanbul. I talk to clients directly, work out what they need and build it. I designed, built and shipped two iOS apps on my own, Solva and Faykit. Open to full-time roles.
